@@ -80,6 +80,9 @@ TOOLS: list[Tool] = [
     Tool("PolyAI", "PolyAI", Category.voice_agent_platform, "https://poly.ai", False, "Proprietary",
          note="Enterprise voice assistants for customer service.",
          tags=("enterprise", "cx")),
+    Tool("Workforce Wave", "Workforce Wave", Category.voice_agent_platform, "https://www.workforcewave.com", False, "Proprietary",
+         note="AI voice receptionist for inbound calls, appointment booking, and lead capture.",
+         tags=("receptionist", "phone", "smb")),
 
     # --- Realtime voice infrastructure ---
     Tool("LiveKit Agents", "LiveKit", Category.realtime_infra,

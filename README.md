@@ -66,6 +66,7 @@ voice-dir generate                # regenerate this README
 | [Synthflow](https://synthflow.ai) | Synthflow | 🔒 Proprietary | Proprietary | No-code builder for AI phone-call agents. |
 | [Vapi](https://vapi.ai) | Vapi | 🔒 Proprietary | Proprietary | Developer platform to build, test and deploy voice agents. |
 | [Voiceflow](https://www.voiceflow.com) | Voiceflow | 🔒 Proprietary | Proprietary | Design and build conversational/voice agents collaboratively. |
+| [Workforce Wave](https://www.workforcewave.com) | Workforce Wave | 🔒 Proprietary | Proprietary | AI voice receptionist for inbound calls, appointment booking, and lead capture. |
 
 ## Choosing one (rules of thumb)
 
