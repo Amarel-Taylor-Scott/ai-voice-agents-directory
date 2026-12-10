@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this curated directory or CLI in your research or workflow, please cite it as below."
+title: "AI Voice Agents Directory"
+type: software
+version: "1.0.0"
+date-released: "2026-12-10"
+license: "MIT"
+repository-code: "https://github.com/Amarel-Taylor-Scott/ai-voice-agents-directory"
+url: "https://github.com/Amarel-Taylor-Scott/ai-voice-agents-directory"
+authors:
+  - family-names: "Amarel"
+    given-names: "Taylor"
+    affiliation: "Teleion Labs Incorporated"
+    email: "taylor@teleionlabs.com"
+abstract: "Curated directory of real-time voice AI agent platforms, speech engines, and telephony + CLI."
+keywords:
+  - voice-ai
+  - ai-agents
+  - speech
+  - curated-list
+  - directory
