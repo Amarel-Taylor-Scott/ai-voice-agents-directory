@@ -1,0 +1,16 @@
+# AI Voice Agents Directory
+
+> Curated, pure-stdlib Python registry and CLI cataloging real-time voice AI agent platforms, WebRTC media and orchestration frameworks, low-latency STT/TTS speech blocks, and PSTN/SIP telephony APIs.
+
+## Core Documentation & Specs
+
+- [README.md](README.md): Auto-generated voice-agent directory tables, quick-start CLI commands, selection rules of thumb, and Multi-Silo Analog `0-100` Org Brain ecosystem links.
+- [SKILL.md](SKILL.md): Agent skill instructions, deterministic CLI workflows, and continuous `0-100%` analog confidence calibration (`70%` Default Usable Confidence).
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Prior-art acknowledgments for realtime media protocols, speech research, and clean-room MIT stdlib implementation notes.
+- [LICENSE](LICENSE): MIT license governing the repository code and catalog metadata structure.
+
+## Source Modules
+
+- [data.py](data.py): Typed `Category` enum and `Tool` dataclass registry entries.
+- [main.py](main.py): Zero-dependency `voice-dir` CLI (`list`, `search`, `categories`, `stats`, `export`, `generate`).
+- [report.py](report.py): Deterministic `README.md` Markdown generator.

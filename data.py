@@ -1,4 +1,4 @@
-"""AI Voice Agents Directory — curated registry.
+"""AI Voice Agents Directory - curated registry.
 
 A catalog of tools for building real-time, conversational **voice AI agents**:
 end-to-end voice-agent platforms, realtime media/orchestration infrastructure,
@@ -6,7 +6,7 @@ a few core speech (STT/TTS) building blocks, and the telephony APIs that connect
 agents to phone calls.
 
 This is the *voice-agent* catalog (orchestration, turn-taking, realtime,
-telephony) — distinct from a raw TTS/STT API list; only a handful of core
+telephony), distinct from a raw TTS/STT API list; only a handful of core
 speech blocks are included for context. Each entry records: name, org, category,
 whether it is open source, its license (or "Proprietary"), a short note, and a
 canonical link (GitHub repo for OSS, homepage for hosted services). Uncertain
@@ -48,7 +48,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public voice-AI agent tools (links only).
+# Registry - curated, public voice-AI agent tools (links only).
 # Licenses verified to best effort; uncertain ones omitted.
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
@@ -75,7 +75,7 @@ TOOLS: list[Tool] = [
          note="Conversational AI agents on top of high-quality TTS.",
          tags=("tts", "conversational")),
     Tool("Hume AI", "Hume AI", Category.voice_agent_platform, "https://www.hume.ai", False, "Proprietary",
-         note="Empathic Voice Interface (EVI) — emotionally aware voice agents.",
+         note="Empathic Voice Interface (EVI): emotionally aware voice agents.",
          tags=("empathic", "evi")),
     Tool("PolyAI", "PolyAI", Category.voice_agent_platform, "https://poly.ai", False, "Proprietary",
          note="Enterprise voice assistants for customer service.",

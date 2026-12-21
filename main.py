@@ -1,4 +1,4 @@
-"""AI Voice Agents Directory — CLI.
+"""AI Voice Agents Directory - CLI.
 
 Search, filter, and export a curated registry of voice-AI agent tools, and
 regenerate the README from it.
