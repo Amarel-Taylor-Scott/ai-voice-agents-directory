@@ -1,0 +1,13 @@
+{"from": "github:Amarel-Taylor-Scott/ai-voice-agents-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-voice-agents-directory", "to": "github:livekit/agents", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-voice-agents-directory", "to": "github:openai/whisper", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-voice-agents-directory", "to": "github:pipecat-ai/pipecat", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-voice-agents-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/ai-voice-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-voice-agents-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/ai-voice-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-voice-agents-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/ai-voice-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-voice-agents-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/ai-voice-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-voice-agents-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ai-voice-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-voice-agents-directory/data.py", "to": "github:Amarel-Taylor-Scott/ai-voice-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-voice-agents-directory/main.py", "to": "github:Amarel-Taylor-Scott/ai-voice-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-voice-agents-directory/report.py", "to": "github:Amarel-Taylor-Scott/ai-voice-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-voice-agents-directory/tests", "to": "github:Amarel-Taylor-Scott/ai-voice-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
