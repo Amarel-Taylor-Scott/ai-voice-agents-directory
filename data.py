@@ -83,6 +83,9 @@ TOOLS: list[Tool] = [
     Tool("Workforce Wave", "Workforce Wave", Category.voice_agent_platform, "https://www.workforcewave.com", False, "Proprietary",
          note="AI voice receptionist for inbound calls, appointment booking, and lead capture.",
          tags=("receptionist", "phone", "smb")),
+    Tool("PTALK", "PTALK", Category.voice_agent_platform, "https://en.ptalkai.com", False, "Proprietary",
+         note="Custom voice-AI agent hardware OEM/ODM platform and multilingual smart voice devices.",
+         tags=("hardware", "oem", "multilingual")),
 
     # --- Realtime voice infrastructure ---
     Tool("LiveKit Agents", "LiveKit", Category.realtime_infra,
